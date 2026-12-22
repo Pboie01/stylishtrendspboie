@@ -1,12 +1,14 @@
-<!DOCTYPE html><html class="dark" lang="en"><head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Stylishtrends_Pboie - Nagpur</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com" rel="preconnect">
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
     tailwind.config = {
       darkMode: "class",
@@ -107,6 +109,78 @@
     scroll-behavior: smooth;
   }
 
+  .material-symbols-outlined,
+  .select-none-decorative {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  img {
+    user-drag: none;
+    -webkit-user-drag: none;
+  }
+
+  section[id],
+  div[id="contact"] {
+    scroll-margin-top: 80px;
+  }
+
+  @media (min-width: 768px) {
+    #desktop-nav {
+      display: flex !important;
+      white-space: nowrap;
+      flex-wrap: nowrap;
+    }
+    #mobile-menu-btn {
+      display: none !important;
+    }
+    #mobile-menu {
+      display: none !important;
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    #desktop-nav {
+      display: none !important;
+    }
+    #site-header {
+      height: 80px;
+    }
+    #site-header > div {
+      height: 80px;
+    }
+    #mobile-menu {
+      position: fixed;
+      top: 80px;
+      left: 0;
+      right: 0;
+      width: 100%;
+      background-color: #fff9ec;
+      z-index: 49;
+      overflow-x: hidden;
+      border-bottom: 1px solid #544b2b;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+    }
+    #mobile-menu a {
+      min-height: 48px;
+      padding: 0.75rem 1.5rem;
+      display: flex;
+      align-items: center;
+      color: #1c1910;
+      border-bottom: 1px solid rgba(84, 75, 43, 0.2);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    #mobile-menu a:hover {
+      background-color: rgba(212, 175, 55, 0.15);
+      color: #705e00;
+    }
+    #mobile-menu a:focus-visible {
+      outline: 2px solid #705e00;
+      outline-offset: -2px;
+    }
+  }
+
   @keyframes fadeInUp {
     from {
       opacity: 0;
@@ -202,26 +276,25 @@
     }
   }
 </style>
-<link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/aida-public/AB6AXuAZOaAxItAtD_yxqVbwbl3K13qmCM0ItQsQO4qPvNBbc0CK_YrLtIoW3WGhj6TdLPH_amrfh6sBfWQzzlJ1UnJNrkBjn45lE7ONHkX0wzEpEvNnIVKnYHyjsTv7k5LUe8MPLe51YHGb5-0VEHaRwCXJWYf38mI_jG0xmJ207h6BZ1rV4GPp-jbIFsqeVs3aL4YYVH8iKQtqNOLuwIK0Cud5W8BLrs0hMWOcuz2aND4CaqxiyTmhTTi6"></head>
+<link href="https://lh3.googleusercontent.com/aida-public/AB6AXuAZOaAxItAtD_yxqVbwbl3K13qmCM0ItQsQO4qPvNBbc0CK_YrLtIoW3WGhj6TdLPH_amrfh6sBfWQzzlJ1UnJNrkBjn45lE7ONHkX0wzEpEvNnIVKnYHyjsTv7k5LUe8MPLe51YHGb5-0VEHaRwCXJWYf38mI_jG0xmJ207h6BZ1rV4GPp-jbIFsqeVs3aL4YYVH8iKQtqNOLuwIK0Cud5W8BLrs0hMWOcuz2aND4CaqxiyTmhTTi6" rel="icon" type="image/png"/></head>
 <body class="bg-background text-on-background font-body-md antialiased selection:bg-primary selection:text-on-primary">
-<!-- Top Navigation Bar -->
-<header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#fff9ec] border-b border-outline-variant" id="site-header" style="background-color: #fff9ec;">
 <div class="flex justify-between items-center w-full px-gutter py-space-sm max-w-7xl mx-auto">
 <div class="flex items-center gap-3">
 <div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary font-bold shadow-[0_0_15px_rgba(255,215,0,0.3)]">
-<img alt="Logo" class="w-full h-full object-cover rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLJQav8ywa6KhEr5vFqxnl5hFQLgyC2uI67iOhWR22_Fnok3Q-wdld8xA5ijjKqWVB6LG8d7u9HJZ9ULqXg9Di7a1RfcV5_ye1XLmsaxBpgnX8Vdk3UG2J5K-SHQV052Io_eWtsHRFaszFz6c-wkkiiOaLU1YAT5Pvd2evD-Ia8V_H9JbkCaXGrH8PPxQkwcRLwqmoQroanYLNAJjq8b4xAt0fQxaBb1Ej_xBjTLFZiPAn77GwD0xo">
+<img alt="Logo" class="w-full h-full object-cover rounded" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLJQav8ywa6KhEr5vFqxnl5hFQLgyC2uI67iOhWR22_Fnok3Q-wdld8xA5ijjKqWVB6LG8d7u9HJZ9ULqXg9Di7a1RfcV5_ye1XLmsaxBpgnX8Vdk3UG2J5K-SHQV052Io_eWtsHRFaszFz6c-wkkiiOaLU1YAT5Pvd2evD-Ia8V_H9JbkCaXGrH8PPxQkwcRLwqmoQroanYLNAJjq8b4xAt0fQxaBb1Ej_xBjTLFZiPAn77GwD0xo"/>
 </div>
-<a class="text-headline-sm font-headline-sm font-bold text-on-surface dark:text-on-surface italic text-primary" href="#home">Stylishtrends_Pboie</a>
+<a class="text-headline-sm font-headline-sm font-bold text-[#1c1910] italic hover:text-[#705e00] transition-colors" href="#home">Stylishtrends_Pboie</a>
 </div>
-<nav class="hidden md:flex items-center gap-space-md">
-<a class="text-label-md font-label-md font-bold transition-all duration-200 text-on-surface-variant" href="#home">Home</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#services">Services</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#whyus">Why Us</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#about">About</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#founder">Founder</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#gallery">Gallery</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#testimonials">Testimonials</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#contact">Contact</a>
+<nav class="hidden md:flex items-center gap-space-md" id="desktop-nav">
+<a class="font-label-md font-bold transition-all duration-200 text-[#1c1910] hover:text-[#705e00] text-base" href="#home">Home</a>
+<a class="font-label-md text-[#1c1910] hover:text-[#705e00] transition-colors transition-all duration-200 text-base font-bold" href="#services">Services</a>
+<a class="font-label-md text-[#1c1910] hover:text-[#705e00] transition-colors transition-all duration-200 text-base font-bold" href="#whyus">Why Us</a>
+<a class="font-label-md text-[#1c1910] hover:text-[#705e00] transition-colors transition-all duration-200 text-base font-bold" href="#about">About</a>
+<a class="font-label-md text-[#1c1910] hover:text-[#705e00] transition-colors transition-all duration-200 text-base font-bold" href="#founder">Founder</a>
+<a class="font-label-md text-[#1c1910] hover:text-[#705e00] transition-colors transition-all duration-200 text-base font-bold" href="#gallery">Gallery</a>
+<a class="font-label-md text-[#1c1910] hover:text-[#705e00] transition-colors transition-all duration-200 text-base font-bold" href="#testimonials">Testimonials</a>
+<a class="font-label-md text-[#1c1910] hover:text-[#705e00] transition-colors transition-all duration-200 text-base font-bold" href="#contact">Contact</a>
 </nav>
 <div class="hidden md:block">
 <a class="px-space-sm py-2 rounded bg-primary text-on-primary font-label-md hover:opacity-90 transition-all duration-200 flex items-center gap-2 shadow-[0_0_15px_rgba(255,215,0,0.2)] animate-gold-shimmer" href="https://wa.me/9834941993?text=Hi,%20I%20saw%20your%20demo%20website%20and%20want%20to%20know%20more%20about%20your%20web%20development%20services." target="_blank">
@@ -230,23 +303,37 @@
         </a>
 </div>
 <div class="md:hidden">
-<button class="text-on-surface p-2">
-<span class="material-symbols-outlined" data-icon="menu">menu</span>
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation menu" class="text-[#1c1910] p-2 rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-[#705e00]" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined" data-icon="menu" id="mobile-menu-icon">menu</span>
 </button>
 </div>
 </div>
 </header>
-<!-- Sticky WhatsApp Button -->
+<nav aria-label="Mobile Navigation" id="mobile-menu" style="display: none; opacity: 0; transform: translateY(-8px); visibility: hidden; background-color: #fff9ec;">
+<a class="text-label-md font-label-md font-bold" href="#home">Home</a>
+<a class="text-label-md font-label-md" href="#services">Services</a>
+<a class="text-label-md font-label-md" href="#whyus">Why Us</a>
+<a class="text-label-md font-label-md" href="#about">About</a>
+<a class="text-label-md font-label-md" href="#founder">Founder</a>
+<a class="text-label-md font-label-md" href="#gallery">Gallery</a>
+<a class="text-label-md font-label-md" href="#testimonials">Testimonials</a>
+<a class="text-label-md font-label-md" href="#contact">Contact</a>
+<div class="p-4">
+<a class="px-space-sm py-3 rounded bg-primary text-on-primary font-label-md font-bold hover:opacity-90 transition-all duration-200 flex items-center justify-center gap-2 shadow-[0_0_15px_rgba(255,215,0,0.2)]" href="https://wa.me/9834941993?text=Hi,%20I%20saw%20your%20demo%20website%20and%20want%20to%20know%20more%20about%20your%20web%20development%20services." style="border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor;" target="_blank">
+<span class="material-symbols-outlined text-sm" data-icon="chat">chat</span>
+      Get in Touch
+    </a>
+</div>
+</nav>
 <div class="fixed bottom-6 right-6 z-50">
 <a aria-label="WhatsApp Contact" class="flex items-center justify-center w-14 h-14 bg-[#25D366] text-white rounded-full shadow-[0_0_20px_rgba(37,211,102,0.4)] hover:scale-105 transition-transform duration-200 animate-whatsapp-pulse animate-ambient-float" href="https://wa.me/9834941993?text=Hi,%20I%20saw%20your%20demo%20website%20and%20want%20to%20know%20more%20about%20your%20web%20development%20services." target="_blank">
-<span class="material-symbols-outlined text-2xl" data-icon="chat" style="font-variation-settings: &quot;FILL&quot; 1;">chat</span>
+<span class="material-symbols-outlined text-2xl" data-icon="chat" style='font-variation-settings: "FILL" 1;'>chat</span>
 </a>
 </div>
-<!-- HERO / BANNER section -->
 <section class="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden" id="home">
 <div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
 <div class="md:col-span-7 space-y-6">
-<span class="text-label-md font-label-md text-tertiary uppercase tracking-wider inline-block animate-fade-in-up animate-ambient-float">Nagpur Creative Excellence</span>
+<span class="text-label-md font-label-md text-tertiary uppercase tracking-wider inline-block animate-fade-in-up animate-ambient-float select-none-decorative">Nagpur Creative Excellence</span>
 <h1 class="text-display-lg font-display-lg text-on-surface animate-fade-in-up delay-100">Professional Indian Creative Team in Nagpur</h1>
 <p class="text-body-lg font-body-lg text-on-surface-variant animate-fade-in-up delay-200">Elevating brands through bespoke digital production, cinematic storytelling, and world-class web engineering right from the heart of Orange City.</p>
 <div class="pt-4 flex flex-wrap gap-4 items-center animate-fade-in-up delay-300">
@@ -261,30 +348,28 @@
 </div>
 <div class="md:col-span-5 relative animate-fade-in-up delay-200">
 <div class="relative rounded-xl overflow-hidden border border-outline-variant shadow-2xl shadow-primary/10 group">
-<img class="w-full h-[400px] object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSWzl-rT05juCJ7exTFBucyV6dvCp-hpAThwcO01OMcpLsswNqxPoSeZyfvZoc9DlB3vMk4yvWXCJ-gwNvt4bvXIdGdGhHZRkSwNJlleyTM5RMUIK0Ilo9-LaQPvjD3ITft326CY4Y0wquQ03BiU48VrfZTeP72vQ4UaCdE8FldTarzn4CfFTyseu_H0ezYjYaW29NjeX_A0byTd5MZPbvP45LXxFV8M2RVqCSh60">
-<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80"></div>
-<div class="absolute bottom-4 left-4 right-4 p-4 bg-surface/90 backdrop-blur-md rounded border border-outline-variant">
+<img class="w-full h-[400px] object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSWzl-rT05juCJ7exTFBucyV6dvCp-hpAThwcO01OMcpLsswNqxPoSeZyfvZoc9DlB3vMk4yvWXCJ-gwNvt4bvXIdGdGhHZRkSwNJlleyTM5RMUIK0Ilo9-LaQPvjD3ITft326CY4Y0wquQ03BiU48VrfZTeP72vQ4UaCdE8FldTarzn4CfFTyseu_H0ezYjYaW29NjeX_A0byTd5MZPbvP45LXxFV8M2RVqCSh60"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80 select-none-decorative"></div>
+<div class="absolute bottom-4 left-4 right-4 p-4 bg-surface/90 backdrop-blur-md rounded border border-outline-variant select-none-decorative">
 <p class="text-body-sm font-body-sm text-on-surface"> Nagpur agency creating cinematic digital masterpieces </p>
 </div>
 </div>
 </div>
 </div>
 </section>
-<!-- SERVICES / PROGRAMS section -->
 <section class="py-20 bg-surface-container-lowest text-on-surface border-y border-outline-variant" id="services">
 <div class="max-w-7xl mx-auto px-gutter">
-<div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">Expertise Offered Daily</span>
+<div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">Expertise Offered Daily</span>
 <h2 class="text-headline-lg font-headline-lg">Our Comprehensive Digital &amp; Creative Production Services in Nagpur</h2>
 <p class="text-body-md font-body-md text-on-surface-variant">We deliver end-to-end solutions tailored for ambitious enterprises seeking unparalleled digital dominance and robust technological architecture.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<!-- Service 1 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn3-WYXn5epo1NhQ8Wo68plceK0GH7ByRssPcucdd06gZVC8qm2JnyiMu-iorZK4BN1QxoSuzcrRogqsTca-m9-BBp_ZgeVOguLDZeRD3gZbBGqf1UOM_OLE9OnBQcE5jYCgEzj_1KY2-RI7tzZDXF-eH0NFqiZTgx0D0RwNYs4N7IBlrGk07dcHo_8pzwoYvHA4mpKdOxT1uIfwaUhZMnvMi-WfwVbNoRCMEZIN4">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">01 / Dev</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn3-WYXn5epo1NhQ8Wo68plceK0GH7ByRssPcucdd06gZVC8qm2JnyiMu-iorZK4BN1QxoSuzcrRogqsTca-m9-BBp_ZgeVOguLDZeRD3gZbBGqf1UOM_OLE9OnBQcE5jYCgEzj_1KY2-RI7tzZDXF-eH0NFqiZTgx0D0RwNYs4N7IBlrGk07dcHo_8pzwoYvHA4mpKdOxT1uIfwaUhZMnvMi-WfwVbNoRCMEZIN4"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">01 / Dev</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Web Engineering Hub</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">Bespoke Web Development</h3>
@@ -292,12 +377,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 2 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI4ZI7KHp6fgysLSVNINueUdoZQ2uNsEUqd0uGCgGF9HGHXwSG2SJNbZFb1ByfHV9BgChCRDUkyGkZhw9LTf855KfzhjfOiEutK2EWrxd19NXyZMTEkQCbS_1hfVlAUj5XpPEa8iqzHQflE5b39QaElC1LwiUnZNtraize4f0EK2p19pWYSqPbdXwKLyZbNS5kchn4NYtYRFfYPHNF9Cl2ls3m_aogB-9dmkmO37I">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">02 / Film</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI4ZI7KHp6fgysLSVNINueUdoZQ2uNsEUqd0uGCgGF9HGHXwSG2SJNbZFb1ByfHV9BgChCRDUkyGkZhw9LTf855KfzhjfOiEutK2EWrxd19NXyZMTEkQCbS_1hfVlAUj5XpPEa8iqzHQflE5b39QaElC1LwiUnZNtraize4f0EK2p19pWYSqPbdXwKLyZbNS5kchn4NYtYRFfYPHNF9Cl2ls3m_aogB-9dmkmO37I"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">02 / Film</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Cinematic Video Production</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">Commercial &amp; Brand Films</h3>
@@ -305,12 +389,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 3 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBTtvvcFf5g0LAPnZ7x9QZbAcrglos5Krn3e4-e7o8LlZPmZXCIMdFwdMqKioTOvuUVoi1qjyq1E1S6HwrTu-oVTNAyxpPQQ64DTW4bzIYl95wImeMdpu8o1-kStIgThi-yVOifDKj28qcRwVc3MS5pR0onXSzUPw8OOprSyNnXJitjHZqHGvrreaAEW6PxlcjVFFNLgtbTtMZHyHiRgvdyNgsVuc9e5keqZaa8Is">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">03 / Brand</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBTtvvcFf5g0LAPnZ7x9QZbAcrglos5Krn3e4-e7o8LlZPmZXCIMdFwdMqKioTOvuUVoi1qjyq1E1S6HwrTu-oVTNAyxpPQQ64DTW4bzIYl95wImeMdpu8o1-kStIgThi-yVOifDKj28qcRwVc3MS5pR0onXSzUPw8OOprSyNnXJitjHZqHGvrreaAEW6PxlcjVFFNLgtbTtMZHyHiRgvdyNgsVuc9e5keqZaa8Is"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">03 / Brand</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Visual Identity Craft</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">Brand Strategy &amp; UI/UX</h3>
@@ -318,12 +401,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 4 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADuZTordoPufWBqS-WD7u-ATVmwbIooFpyikuUwB9_jLlVMw0sE25EPlqmETDLOR-DOV_H88WbxBhDFKVjdl4uFPnZX0RgH2U6dEWlpevwd2lBA9eS5WHpNeocnIZo66xFaOVZULtboqB7KjRUjEqWvVmEJPGfppIK6dBDAyi2JKACvOQLVRKwIhxOefER9eErfsFNXcT_YdufchIvlPFgA-VR-3D8JOLfEg7GH2g">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">04 / Growth</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADuZTordoPufWBqS-WD7u-ATVmwbIooFpyikuUwB9_jLlVMw0sE25EPlqmETDLOR-DOV_H88WbxBhDFKVjdl4uFPnZX0RgH2U6dEWlpevwd2lBA9eS5WHpNeocnIZo66xFaOVZULtboqB7KjRUjEqWvVmEJPGfppIK6dBDAyi2JKACvOQLVRKwIhxOefER9eErfsFNXcT_YdufchIvlPFgA-VR-3D8JOLfEg7GH2g"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">04 / Growth</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Growth &amp; Performance</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">Performance Marketing</h3>
@@ -331,12 +413,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 5 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYPMKUyGDtzCYzTvxEeFfm8FA-rmabo8FJq3LcPccYSL8YnSgsuRgqpjGOCeppUSzqFNce11Vj0kuX6fIkv-BlgbWU3Qh4_aJ-KvZ5mF2Wav6nw29CFuHL8K4TubfZ9cIsgah_D4ptl7aeZE-hBmS8XNcRf2HD_id5KhY-PBDKNKV-OiTPxeF3ejIj4SU0TQ-ybs1K5gsPynosehfhRrcF_k_1OScbou_cAoAVGpg">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">05 / Audio</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYPMKUyGDtzCYzTvxEeFfm8FA-rmabo8FJq3LcPccYSL8YnSgsuRgqpjGOCeppUSzqFNce11Vj0kuX6fIkv-BlgbWU3Qh4_aJ-KvZ5mF2Wav6nw29CFuHL8K4TubfZ9cIsgah_D4ptl7aeZE-hBmS8XNcRf2HD_id5KhY-PBDKNKV-OiTPxeF3ejIj4SU0TQ-ybs1K5gsPynosehfhRrcF_k_1OScbou_cAoAVGpg"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">05 / Audio</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Immersive Sound Design</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">Audio Engineering &amp; Scoring</h3>
@@ -344,12 +425,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 6 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk5Gaosx78-D6jMmPVwdNTmDJYpitfc5gNQoDKzfwp15jzf2VOJJU3QKGh3iZy_Q9arHwFtFQYILMkS_DdExIo4WEu2JzEGk5ZZyDyOy1YazlfaSroWwpRrd0_GIkVMibPbeSHobUsSW4d7aK4e1h--Bzj_umcKlXvhcKlX0wqOCqCDK2pSCUDSJ-YRqu0yPQmkUvXBS9-7x5wOrMgwOY72j285KKwQQW5hYX2PmU">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">06 / 3D</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk5Gaosx78-D6jMmPVwdNTmDJYpitfc5gNQoDKzfwp15jzf2VOJJU3QKGh3iZy_Q9arHwFtFQYILMkS_DdExIo4WEu2JzEGk5ZZyDyOy1YazlfaSroWwpRrd0_GIkVMibPbeSHobUsSW4d7aK4e1h--Bzj_umcKlXvhcKlX0wqOCqCDK2pSCUDSJ-YRqu0yPQmkUvXBS9-7x5wOrMgwOY72j285KKwQQW5hYX2PmU"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">06 / 3D</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Visual Effects Studio</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">3D Motion &amp; CGI</h3>
@@ -357,12 +437,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 7 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1xx-RO3LkRs6fqQ6csXGvY48C_LYrfFZgEevwgcqvBjh5wA5GcdsuSGRbFQV56Kp1VUoOxchk4_pKu_JbdfVvMwHOlKNimQRoRl8Aj04ebyzy4vr89Uvka4XphCnWka9GFd8xQ_b5Es-c5PBMKqmCvl-xsnGtXy7zRXrb3XIs3qR2rJocc8Q_grDEkbRlfIdCdje1EjLgQSZiIx16Yq9Wdt8pxt2Ti6mZQLPKB98">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">07 / Photo</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1xx-RO3LkRs6fqQ6csXGvY48C_LYrfFZgEevwgcqvBjh5wA5GcdsuSGRbFQV56Kp1VUoOxchk4_pKu_JbdfVvMwHOlKNimQRoRl8Aj04ebyzy4vr89Uvka4XphCnWka9GFd8xQ_b5Es-c5PBMKqmCvl-xsnGtXy7zRXrb3XIs3qR2rJocc8Q_grDEkbRlfIdCdje1EjLgQSZiIx16Yq9Wdt8pxt2Ti6mZQLPKB98"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">07 / Photo</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Commercial Photography</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">E-Commerce &amp; Editorial Shoots</h3>
@@ -370,12 +449,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 8 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdNBYN6ZHFuUkoBzmM2bqca_07bYQK9rZR2Avgrqee0qQlOCTmECoTnhciuNLYsevngVXjrIgFt9u2wB25kudnM6C7SPmS6Vrt56HXnAkUde2bZqLc0HS7AAz4Y1J3z8d3fr-ms8mgyT7OVjIsWn8H7jVqLrcA0oX5Jn1JXssSt7asRJBRay2NYHPZYdaBf-PJXKqTsPyaehrUVNPFuqfuVhtppPFP2cBAGKQyRag">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">08 / Store</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdNBYN6ZHFuUkoBzmM2bqca_07bYQK9rZR2Avgrqee0qQlOCTmECoTnhciuNLYsevngVXjrIgFt9u2wB25kudnM6C7SPmS6Vrt56HXnAkUde2bZqLc0HS7AAz4Y1J3z8d3fr-ms8mgyT7OVjIsWn8H7jVqLrcA0oX5Jn1JXssSt7asRJBRay2NYHPZYdaBf-PJXKqTsPyaehrUVNPFuqfuVhtppPFP2cBAGKQyRag"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">08 / Store</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">E-Commerce Architecture</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">Shopify &amp; Custom Stores</h3>
@@ -383,12 +461,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 9 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH7pvYtR1F8Df9_JvsET4vxEBSNcbuSIslHaa6dzz2eA6sd3itlqzZAYN-42P-ihZymV3qY00fjY_unC6Z1XoWWTsydLAHyw-1awfFepVHMWwA5xilkgdL1-sP3Du0O8D9PLaw213OqA7UVcwliRLzlp--sfvpLrXTIG2ZE6W2anYQqJYdDq3NoWubUI66w1N8lMXolRHvE0uLwXra13iaTJBvX_2qpB1IEeu2an4">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">09 / Social</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH7pvYtR1F8Df9_JvsET4vxEBSNcbuSIslHaa6dzz2eA6sd3itlqzZAYN-42P-ihZymV3qY00fjY_unC6Z1XoWWTsydLAHyw-1awfFepVHMWwA5xilkgdL1-sP3Du0O8D9PLaw213OqA7UVcwliRLzlp--sfvpLrXTIG2ZE6W2anYQqJYdDq3NoWubUI66w1N8lMXolRHvE0uLwXra13iaTJBvX_2qpB1IEeu2an4"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">09 / Social</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Social Media Ecosystems</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">Content Strategy &amp; Management</h3>
@@ -396,12 +473,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 10 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFc_XvXrCaEVamfz1kAkMb4B1iy36K6WjDlF_P3imI5E0LBc7VxO-4efkf0CAPFfn8Uemn-N3o29CuC43mM5iJ_ON7GwbXKnedMidJkqAekHv9IwtTB-vJg9FP_7XgV601NrQa_niV5AZvgsPf6URMAzfmxVy_vWxgjuKSWGG5oh8kZZXwm-IwAL6LZWMA-7vtt7pJu8mgsIyvjG6B0EwboZnELxBI-L_WCXVVHKU">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">10 / SEO</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFc_XvXrCaEVamfz1kAkMb4B1iy36K6WjDlF_P3imI5E0LBc7VxO-4efkf0CAPFfn8Uemn-N3o29CuC43mM5iJ_ON7GwbXKnedMidJkqAekHv9IwtTB-vJg9FP_7XgV601NrQa_niV5AZvgsPf6URMAzfmxVy_vWxgjuKSWGG5oh8kZZXwm-IwAL6LZWMA-7vtt7pJu8mgsIyvjG6B0EwboZnELxBI-L_WCXVVHKU"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">10 / SEO</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Search Dominance</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">Advanced SEO &amp; Authority</h3>
@@ -409,12 +485,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 11 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC41KZLTTlCWFegcxoHNFoQ7H1BF3iZlqY9LAPibfVjRsW7HBbJz0krDnwpP-lDMVf1BvrRo561OPubqZiPaDs93oUrjDcW9-cx06_PXg1r02gU78ktXYY5gNE_saCxqMX33Um38ctmNX7hEfoLSoN8ZMyLc-r8-5RJ3tcvGWj5kz91d4XftndSHkNjAQIwceEL4VSOiqWPKDN2uPaxoiVWwEf4zUDHdTqptcin28M">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">11 / Copy</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC41KZLTTlCWFegcxoHNFoQ7H1BF3iZlqY9LAPibfVjRsW7HBbJz0krDnwpP-lDMVf1BvrRo561OPubqZiPaDs93oUrjDcW9-cx06_PXg1r02gU78ktXYY5gNE_saCxqMX33Um38ctmNX7hEfoLSoN8ZMyLc-r8-5RJ3tcvGWj5kz91d4XftndSHkNjAQIwceEL4VSOiqWPKDN2uPaxoiVWwEf4zUDHdTqptcin28M"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">11 / Copy</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Persuasive Messaging</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">Copywriting &amp; Brand Voice</h3>
@@ -422,12 +497,11 @@
 </div>
 <a class="text-primary text-label-md font-label-md flex items-center gap-1 hover:underline" href="#contact">Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
 </div>
-<!-- Service 12 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-4 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQi1yPLoYIbk3q6wK7-ElLLt6D5ibPPRTxgNdNi_Qhye9hgS4KkGZXdqEV38qTY09IkL27Mo4tvA7rCqPVtdnRT4B1O8Tcp7AEamiUIzVf67ch5dheF1Ylr_TJ3B2HyAXZf07u66UblcXrTdhJzVAbpsakH_S-6R1z_FyfXZ8f_3oszgWKW_eyMhS_4onGyJ8uUW5FOo0tZd0NpU4SJiUVHW_EdRalr_SoO6z0uA8">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">12 / Cloud</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQi1yPLoYIbk3q6wK7-ElLLt6D5ibPPRTxgNdNi_Qhye9hgS4KkGZXdqEV38qTY09IkL27Mo4tvA7rCqPVtdnRT4B1O8Tcp7AEamiUIzVf67ch5dheF1Ylr_TJ3B2HyAXZf07u66UblcXrTdhJzVAbpsakH_S-6R1z_FyfXZ8f_3oszgWKW_eyMhS_4onGyJ8uUW5FOo0tZd0NpU4SJiUVHW_EdRalr_SoO6z0uA8"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">12 / Cloud</span>
 </div>
 <span class="text-label-md font-label-md text-secondary uppercase">Infrastructure &amp; Security</span>
 <h3 class="text-headline-sm font-headline-sm mt-1 mb-2">Cloud Hosting &amp; DevOps</h3>
@@ -438,20 +512,18 @@
 </div>
 </div>
 </section>
-<!-- WHY US / USP SECTION -->
 <section class="py-20 bg-background text-on-surface" id="whyus">
 <div class="max-w-7xl mx-auto px-gutter">
-<div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">The Stylishtrends Advantage</span>
+<div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">The Stylishtrends Advantage</span>
 <h2 class="text-headline-lg font-headline-lg">Why Top Nagpur Brands Choose Stylishtrends_Pboie For Production</h2>
 <p class="text-body-md font-body-md text-on-surface-variant">We combine local cultural fluency with uncompromising global standards to deliver results that consistently exceed expectations.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-<!-- USP 1 -->
-<div class="rounded-xl bg-surface-container-low p-8 border border-outline-variant flex flex-col md:flex-row gap-6 items-center hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container-low p-8 border border-outline-variant flex flex-col md:flex-row gap-6 items-center hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div class="w-full md:w-1/2 h-80 md:h-96 rounded overflow-hidden relative border border-outline-variant shrink-0">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVjKtP2AXeGtATR7PlbUeFF_m1mqbItHmFtMZvzvtuiJPKyfymbdkcElYRoIzHxPHpN5TOU7gb85nTPCTZ10Wa4aPyM1BPpGhHladjJ5-Q-sFIfrnD9y-HOYSioB_D-8OZx92d5OEJ6z9rxZxJiYbZw8veiTr3uiewPGM5AS6YzseQUDpuRgkHvILsdaYkd8QzRPd4lp3J0uYf_JJ8Xfl_1AdXHBR3E_7lQDgFkNQ">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">01 / Pillar</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVjKtP2AXeGtATR7PlbUeFF_m1mqbItHmFtMZvzvtuiJPKyfymbdkcElYRoIzHxPHpN5TOU7gb85nTPCTZ10Wa4aPyM1BPpGhHladjJ5-Q-sFIfrnD9y-HOYSioB_D-8OZx92d5OEJ6z9rxZxJiYbZw8veiTr3uiewPGM5AS6YzseQUDpuRgkHvILsdaYkd8QzRPd4lp3J0uYf_JJ8Xfl_1AdXHBR3E_7lQDgFkNQ"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">01 / Pillar</span>
 </div>
 <div class="w-full md:w-1/2 space-y-3">
 <span class="text-label-md font-label-md text-secondary">Unmatched Regional Mastery</span>
@@ -463,11 +535,10 @@
 </div>
 </div>
 </div>
-<!-- USP 2 -->
-<div class="rounded-xl bg-surface-container-low p-8 border border-outline-variant flex flex-col md:flex-row gap-6 items-center hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container-low p-8 border border-outline-variant flex flex-col md:flex-row gap-6 items-center hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div class="w-full md:w-1/2 h-80 md:h-96 rounded overflow-hidden relative border border-outline-variant shrink-0">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYGSsFEJih5NEA8uyddRqfANPMCX7BpjcIDC6RsHSOFwjKqp2zTJxICx2ohU4GEx4IN6ZQ-ZJSdYh0ZeyvPGMeEre9mdDpF91OUtH8v1AKOfbBIp8uUCZa-EfN9s0BYHsnwW2vxhaXJSFR61bfXHMnrAyCPLPZjrBnNVbeFLW99B7SeWh4keFd_ddNKhmZ2RBxhQC5q1Z7Rw_nrmQlxpwjs6ASoAJpVPVm3w_uyDQ">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">02 / Pillar</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYGSsFEJih5NEA8uyddRqfANPMCX7BpjcIDC6RsHSOFwjKqp2zTJxICx2ohU4GEx4IN6ZQ-ZJSdYh0ZeyvPGMeEre9mdDpF91OUtH8v1AKOfbBIp8uUCZa-EfN9s0BYHsnwW2vxhaXJSFR61bfXHMnrAyCPLPZjrBnNVbeFLW99B7SeWh4keFd_ddNKhmZ2RBxhQC5q1Z7Rw_nrmQlxpwjs6ASoAJpVPVm3w_uyDQ"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">02 / Pillar</span>
 </div>
 <div class="w-full md:w-1/2 space-y-3">
 <span class="text-label-md font-label-md text-secondary">Rigorous Technical Standards</span>
@@ -479,11 +550,10 @@
 </div>
 </div>
 </div>
-<!-- USP 3 -->
-<div class="rounded-xl bg-surface-container-low p-8 border border-outline-variant flex flex-col md:flex-row gap-6 items-center hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container-low p-8 border border-outline-variant flex flex-col md:flex-row gap-6 items-center hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div class="w-full md:w-1/2 h-80 md:h-96 rounded overflow-hidden relative border border-outline-variant shrink-0">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI61PWR54QdwsZ9pxkX9UrxKMHeGgOSVIxUAsJiXj1DDRnxabaxzBnMpEx2etVNnkYKwGZ5Z1lLO3XKyIDQVqAzDVp8hIK1UcSYe7ep27g8NtySx-EMLQ1rKLBQYg6Fj83akGygS_1PocEPeIrMzWdY9AEa3Ff5SVl9mkErr0LAIIOKMFEGHgkQbZmYATeUQUYzaNKgJbcRvhiKxYfH7Z_tTJhs7G-2fl-O0NXOyQ">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">03 / Pillar</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI61PWR54QdwsZ9pxkX9UrxKMHeGgOSVIxUAsJiXj1DDRnxabaxzBnMpEx2etVNnkYKwGZ5Z1lLO3XKyIDQVqAzDVp8hIK1UcSYe7ep27g8NtySx-EMLQ1rKLBQYg6Fj83akGygS_1PocEPeIrMzWdY9AEa3Ff5SVl9mkErr0LAIIOKMFEGHgkQbZmYATeUQUYzaNKgJbcRvhiKxYfH7Z_tTJhs7G-2fl-O0NXOyQ"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">03 / Pillar</span>
 </div>
 <div class="w-full md:w-1/2 space-y-3">
 <span class="text-label-md font-label-md text-secondary">Cinematic Visual Standard</span>
@@ -495,11 +565,10 @@
 </div>
 </div>
 </div>
-<!-- USP 4 -->
-<div class="rounded-xl bg-surface-container-low p-8 border border-outline-variant flex flex-col md:flex-row gap-6 items-center hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container-low p-8 border border-outline-variant flex flex-col md:flex-row gap-6 items-center hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div class="w-full md:w-1/2 h-80 md:h-96 rounded overflow-hidden relative border border-outline-variant shrink-0">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqvaxlfVY6uSDDcG5sDd4ylyhHeofWnHSVz2jj3z2GIoNCmXs6kbsTxsqH4xcycEayTSiJHbZICC1_m2AQ0Rw2veQSmmHzVneOSLh9uI1AgTyQo8tRMFHsN3Zs6h9bRJzN_DEpH7FUrDpM8vFfGH08reUIMlk2GXWwcULzOCJGdxbAmcyrePxBHmGYoYiyxx54T1bB84wr0at1dfuOhmAMeTEFYK2HTwg6codMCMI">
-<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant">04 / Pillar</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqvaxlfVY6uSDDcG5sDd4ylyhHeofWnHSVz2jj3z2GIoNCmXs6kbsTxsqH4xcycEayTSiJHbZICC1_m2AQ0Rw2veQSmmHzVneOSLh9uI1AgTyQo8tRMFHsN3Zs6h9bRJzN_DEpH7FUrDpM8vFfGH08reUIMlk2GXWwcULzOCJGdxbAmcyrePxBHmGYoYiyxx54T1bB84wr0at1dfuOhmAMeTEFYK2HTwg6codMCMI"/>
+<span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-surface/90 text-primary text-label-md font-label-md border border-outline-variant select-none-decorative">04 / Pillar</span>
 </div>
 <div class="w-full md:w-1/2 space-y-3">
 <span class="text-label-md font-label-md text-secondary">Client-Centric Execution</span>
@@ -514,251 +583,228 @@
 </div>
 </div>
 </section>
-<!-- 4. ABOUT US -->
 <section class="py-20 bg-surface-container-lowest text-on-surface border-y border-outline-variant" id="about">
-<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-12 gap-12 items-center reveal-on-scroll is-visible">
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-12 gap-12 items-center reveal-on-scroll">
 <div class="md:col-span-5 relative">
 <div class="relative rounded-xl overflow-hidden border border-outline-variant shadow-2xl shadow-primary/10 group">
-<img class="w-full h-[450px] object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSWzl-rT05juCJ7exTFBucyV6dvCp-hpAThwcO01OMcpLsswNqxPoSeZyfvZoc9DlB3vMk4yvWXCJ-gwNvt4bvXIdGdGhHZRkSwNJlleyTM5RMUIK0Ilo9-LaQPvjD3ITft326CY4Y0wquQ03BiU48VrfZTeP72vQ4UaCdE8FldTarzn4CfFTyseu_H0ezYjYaW29NjeX_A0byTd5MZPbvP45LXxFV8M2RVqCSh60">
+<img class="w-full h-[450px] object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSWzl-rT05juCJ7exTFBucyV6dvCp-hpAThwcO01OMcpLsswNqxPoSeZyfvZoc9DlB3vMk4yvWXCJ-gwNvt4bvXIdGdGhHZRkSwNJlleyTM5RMUIK0Ilo9-LaQPvjD3ITft326CY4Y0wquQ03BiU48VrfZTeP72vQ4UaCdE8FldTarzn4CfFTyseu_H0ezYjYaW29NjeX_A0byTd5MZPbvP45LXxFV8M2RVqCSh60"/>
 </div>
 </div>
 <div class="md:col-span-7 space-y-6">
 <div class="flex items-center gap-3">
-<div class="w-10 h-10 rounded bg-primary flex items-center justify-center text-on-primary font-bold shadow-[0_0_15px_rgba(255,215,0,0.3)]">
+<div class="w-10 h-10 rounded bg-primary flex items-center justify-center text-on-primary font-bold shadow-[0_0_15px_rgba(255,215,0,0.3)] select-none-decorative">
 <span class="material-symbols-outlined text-xl" data-icon="auto_awesome">auto_awesome</span>
 </div>
 <span class="text-headline-sm font-headline-sm font-bold text-on-surface">Stylishtrends_Pboie</span>
 </div>
-<span class="text-label-md font-label-md text-secondary uppercase tracking-wider">About Our Nagpur Studio</span>
+<span class="text-label-md font-label-md text-secondary uppercase tracking-wider select-none-decorative">About Our Nagpur Studio</span>
 <h2 class="text-headline-lg font-headline-lg">Pioneering Digital Excellence From The Heart of Orange City</h2>
 <p class="text-body-lg font-body-lg text-on-surface-variant">With over <strong class="text-primary">9+ years of experience</strong> and more than <strong class="text-primary">450+ completed projects</strong>, Stylishtrends_Pboie stands as Nagpur's premier creative and technological powerhouse. We pride ourselves on achieving <strong class="text-primary">100% client satisfaction</strong> by seamlessly blending deep regional market insight with cutting-edge engineering and Hollywood-grade cinematic production.</p>
 </div>
 </div>
 </section>
-<!-- 5. CTA SECTION -->
 <section class="py-20 bg-surface-container text-on-surface border-b border-outline-variant">
-<div class="max-w-4xl mx-auto px-gutter text-center space-y-8 reveal-on-scroll is-visible">
+<div class="max-w-4xl mx-auto px-gutter text-center space-y-8 reveal-on-scroll">
 <h2 class="text-headline-lg font-headline-lg">Ready To Elevate Your Brand With Cinematic Production?</h2>
 <p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto">Connect directly with our expert team in Nagpur to discuss your upcoming web development, video production, or digital growth project.</p>
 <div class="pt-4 flex justify-center">
 <a class="px-space-md py-4 rounded bg-[#25D366] text-white font-label-md font-bold hover:opacity-90 transition-all flex items-center gap-3 shadow-[0_0_20px_rgba(37,211,102,0.4)] animate-whatsapp-pulse" href="https://wa.me/9834941993?text=Hi,%20I%20saw%20your%20demo%20website%20and%20want%20to%20know%20more%20about%20your%20web%20development%20services." target="_blank">
-<span class="material-symbols-outlined text-xl" data-icon="chat" style="font-variation-settings: &quot;FILL&quot; 1;">chat</span>
+<span class="material-symbols-outlined text-xl" data-icon="chat" style='font-variation-settings: "FILL" 1;'>chat</span>
             Connect on WhatsApp
           </a>
 </div>
 </div>
 </section>
-<!-- 6. FOUNDER SECTION -->
 <section class="py-20 bg-background text-on-surface" id="founder">
 <div class="max-w-7xl mx-auto px-gutter">
-<div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">Visionary Leadership</span>
+<div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">Visionary Leadership</span>
 <h2 class="text-headline-lg font-headline-lg">Meet Our Founder</h2>
 <p class="text-body-md font-body-md text-on-surface-variant">Driving innovation, creative precision, and business growth across Central India.</p>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center mb-16 reveal-on-scroll is-visible">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center mb-16 reveal-on-scroll">
 <div class="md:col-span-4 flex justify-center">
 <div class="w-64 h-64 md:w-80 md:h-80 rounded-xl overflow-hidden border-2 border-primary shadow-[0_0_30px_rgba(255,215,0,0.2)] relative group">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa2rb23shtuijz33RWFg5wS_FVTRui3KDSqafxTzwf5C3xjik4GMd5UKC1HovFzJ3m6ATzfrfroaBX4aCfMvw13f0625fFrcuwv5fUDYnFfA1G2FuPLDNiuclyHqIayo6gicrYxiYDktlKnuBqcafGPJUXuoObJXDyQJLukI52u5kLeEbVxXiBZrrkyXaY9CCdRPS03hpunrt0xv4f4c3KhKqzIjxXNHTDDgQkHetj4kYqomAcb8Mv">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa2rb23shtuijz33RWFg5wS_FVTRui3KDSqafxTzwf5C3xjik4GMd5UKC1HovFzJ3m6ATzfrfroaBX4aCfMvw13f0625fFrcuwv5fUDYnFfA1G2FuPLDNiuclyHqIayo6gicrYxiYDktlKnuBqcafGPJUXuoObJXDyQJLukI52u5kLeEbVxXiBZrrkyXaY9CCdRPS03hpunrt0xv4f4c3KhKqzIjxXNHTDDgQkHetj4kYqomAcb8Mv"/>
 </div>
 </div>
 <div class="md:col-span-8 space-y-4">
-<h3 class="text-headline-md font-headline-md text-on-surface">Pradnesh D.&nbsp;</h3>
+<h3 class="text-headline-md font-headline-md text-on-surface">Pradnesh D. </h3>
 <span class="text-label-md font-label-md text-primary uppercase tracking-wider block">Founder &amp; Chief Creative Officer</span>
 <p class="text-body-md font-body-md text-on-surface-variant">With nearly a decade of dedicated leadership in digital media and software engineering, Pooja has spearheaded Stylishtrends_Pboie from a local Nagpur startup into a trusted regional leader. Her visionary approach combines artistic storytelling with scalable technical frameworks, empowering hundreds of businesses to achieve unmatched market dominance.</p>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
-<!-- Achievement 1 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">01 / Milestone</span>
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">01 / Milestone</span>
 <h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Strategic Brand Vision</h4>
 <p class="text-body-sm font-body-sm text-on-surface-variant">Crafted distinctive identity blueprints for over 450+ successful commercial brands.</p>
 <div class="pt-2">
 <span class="text-headline-md font-headline-md text-primary">450+</span>
 </div>
 </div>
-<!-- Achievement 2 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">02 / Milestone</span>
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">02 / Milestone</span>
 <h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Industry Experience</h4>
 <p class="text-body-sm font-body-sm text-on-surface-variant">Spearheaded 9+ years of continuous digital innovation and creative production.</p>
 <div class="pt-2">
 <span class="text-headline-md font-headline-md text-primary">9+ Yrs</span>
 </div>
 </div>
-<!-- Achievement 3 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">03 / Milestone</span>
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">03 / Milestone</span>
 <h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Client Satisfaction Rate</h4>
 <p class="text-body-sm font-body-sm text-on-surface-variant">Maintained flawless service delivery records achieving complete client delight.</p>
 <div class="pt-2">
 <span class="text-headline-md font-headline-md text-primary">100%</span>
 </div>
 </div>
-<!-- Achievement 4 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">04 / Milestone</span>
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">04 / Milestone</span>
 <h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Cinematic Productions</h4>
 <p class="text-body-sm font-body-sm text-on-surface-variant">Directed over 200 high-definition commercial films and brand video assets.</p>
 <div class="pt-2">
 <span class="text-headline-md font-headline-md text-primary">200+</span>
 </div>
 </div>
-<!-- Achievement 5 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">05 / Milestone</span>
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">05 / Milestone</span>
 <h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Web Platforms Built</h4>
 <p class="text-body-sm font-body-sm text-on-surface-variant">Engineered robust, lightning-fast digital flagship stores and web apps.</p>
 <div class="pt-2">
 <span class="text-headline-md font-headline-md text-primary">350+</span>
 </div>
 </div>
-<!-- Achievement 6 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">06 / Milestone</span>
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">06 / Milestone</span>
 <h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Regional Team Led</h4>
 <p class="text-body-sm font-body-sm text-on-surface-variant">Mentored an elite crew of 30+ talented developers, designers, and creators.</p>
 <div class="pt-2">
 <span class="text-headline-md font-headline-md text-primary">30+</span>
 </div>
 </div>
-<!-- Achievement 7 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">07 / Milestone</span>
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">07 / Milestone</span>
 <h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Market Impact Award</h4>
 <p class="text-body-sm font-body-sm text-on-surface-variant">Recognized as top Central Indian digital agency leader multiple times.</p>
 <div class="pt-2">
 <span class="text-headline-md font-headline-md text-primary">15+</span>
 </div>
 </div>
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible"><span class="text-label-md font-label-md text-secondary">08 / Milestone</span><h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Global Media Recognition</h4><p class="text-body-sm font-body-sm text-on-surface-variant">Honored across international creative festivals for cinematic excellence.</p><div class="pt-2"><span class="text-headline-md font-headline-md text-primary">12+</span></div></div><div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible"><span class="text-label-md font-label-md text-secondary">09 / Milestone</span><h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Digital Campaign Reach</h4><p class="text-body-sm font-body-sm text-on-surface-variant">Scaled targeted multi-channel ad campaigns reaching millions of engaged customers across India.</p><div class="pt-2"><span class="text-headline-md font-headline-md text-primary">50M+</span></div></div><div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible"><span class="text-label-md font-label-md text-secondary">10 / Milestone</span><h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Creative Awards Won</h4><p class="text-body-sm font-body-sm text-on-surface-variant">Honored with prestigious regional and national accolades for excellence in commercial filmmaking.</p><div class="pt-2"><span class="text-headline-md font-headline-md text-primary">25+</span></div></div><div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible"><span class="text-label-md font-label-md text-secondary">11 / Milestone</span><h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Retainer Client Partnerships</h4><p class="text-body-sm font-body-sm text-on-surface-variant">Built long-term strategic growth partnerships with leading Central Indian enterprise brands.</p><div class="pt-2"><span class="text-headline-md font-headline-md text-primary">120+</span></div></div><div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible"><span class="text-label-md font-label-md text-secondary">12 / Milestone</span><h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Studio Production Hours</h4><p class="text-body-sm font-body-sm text-on-surface-variant">Logged thousands of hours in high-end cinematography, editing, and bespoke web engineering.</p><div class="pt-2"><span class="text-headline-md font-headline-md text-primary">15K+</span></div></div></div>
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll"><span class="text-label-md font-label-md text-secondary select-none-decorative">08 / Milestone</span><h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Global Media Recognition</h4><p class="text-body-sm font-body-sm text-on-surface-variant">Honored across international creative festivals for cinematic excellence.</p><div class="pt-2"><span class="text-headline-md font-headline-md text-primary">12+</span></div></div><div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll"><span class="text-label-md font-label-md text-secondary select-none-decorative">09 / Milestone</span><h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Digital Campaign Reach</h4><p class="text-body-sm font-body-sm text-on-surface-variant">Scaled targeted multi-channel ad campaigns reaching millions of engaged customers across India.</p><div class="pt-2"><span class="text-headline-md font-headline-md text-primary">50M+</span></div></div><div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll"><span class="text-label-md font-label-md text-secondary select-none-decorative">10 / Milestone</span><h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Creative Awards Won</h4><p class="text-body-sm font-body-sm text-on-surface-variant">Honored with prestigious regional and national accolades for excellence in commercial filmmaking.</p><div class="pt-2"><span class="text-headline-md font-headline-md text-primary">25+</span></div></div><div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll"><span class="text-label-md font-label-md text-secondary select-none-decorative">11 / Milestone</span><h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Retainer Client Partnerships</h4><p class="text-body-sm font-body-sm text-on-surface-variant">Built long-term strategic growth partnerships with leading Central Indian enterprise brands.</p><div class="pt-2"><span class="text-headline-md font-headline-md text-primary">120+</span></div></div><div class="rounded-xl bg-surface-container p-6 border border-outline-variant space-y-2 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll"><span class="text-label-md font-label-md text-secondary select-none-decorative">12 / Milestone</span><h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Studio Production Hours</h4><p class="text-body-sm font-body-sm text-on-surface-variant">Logged thousands of hours in high-end cinematography, editing, and bespoke web engineering.</p><div class="pt-2"><span class="text-headline-md font-headline-md text-primary">15K+</span></div></div></div>
 </div>
 </section>
-<!-- 7. PHOTO GALLERY – SUCCESS STORIES -->
 <section class="py-20 bg-surface-container-lowest text-on-surface border-y border-outline-variant" id="gallery">
 <div class="max-w-7xl mx-auto px-gutter">
-<div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">Visual Portfolio</span>
+<div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">Visual Portfolio</span>
 <h2 class="text-headline-lg font-headline-lg">Captivating Visual Moments From Our Nagpur Success Stories</h2>
 <p class="text-body-md font-body-md text-on-surface-variant">Explore our high-end production frames showcasing talented Indian creative professionals and cutting-edge digital engineering projects.</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-<!-- Item 1 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSWzl-rT05juCJ7exTFBucyV6dvCp-hpAThwcO01OMcpLsswNqxPoSeZyfvZoc9DlB3vMk4yvWXCJ-gwNvt4bvXIdGdGhHZRkSwNJlleyTM5RMUIK0Ilo9-LaQPvjD3ITft326CY4Y0wquQ03BiU48VrfZTeP72vQ4UaCdE8FldTarzn4CfFTyseu_H0ezYjYaW29NjeX_A0byTd5MZPbvP45LXxFV8M2RVqCSh60">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSWzl-rT05juCJ7exTFBucyV6dvCp-hpAThwcO01OMcpLsswNqxPoSeZyfvZoc9DlB3vMk4yvWXCJ-gwNvt4bvXIdGdGhHZRkSwNJlleyTM5RMUIK0Ilo9-LaQPvjD3ITft326CY4Y0wquQ03BiU48VrfZTeP72vQ4UaCdE8FldTarzn4CfFTyseu_H0ezYjYaW29NjeX_A0byTd5MZPbvP45LXxFV8M2RVqCSh60"/>
 </div>
 <span class="text-label-md font-label-md text-primary">Studio Collaboration Frame</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Indian creative team reviewing high resolution storyboard edits together.</p>
 </div>
 </div>
-<!-- Item 2 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn3-WYXn5epo1NhQ8Wo68plceK0GH7ByRssPcucdd06gZVC8qm2JnyiMu-iorZK4BN1QxoSuzcrRogqsTca-m9-BBp_ZgeVOguLDZeRD3gZbBGqf1UOM_OLE9OnBQcE5jYCgEzj_1KY2-RI7tzZDXF-eH0NFqiZTgx0D0RwNYs4N7IBlrGk07dcHo_8pzwoYvHA4mpKdOxT1uIfwaUhZMnvMi-WfwVbNoRCMEZIN4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn3-WYXn5epo1NhQ8Wo68plceK0GH7ByRssPcucdd06gZVC8qm2JnyiMu-iorZK4BN1QxoSuzcrRogqsTca-m9-BBp_ZgeVOguLDZeRD3gZbBGqf1UOM_OLE9OnBQcE5jYCgEzj_1KY2-RI7tzZDXF-eH0NFqiZTgx0D0RwNYs4N7IBlrGk07dcHo_8pzwoYvHA4mpKdOxT1uIfwaUhZMnvMi-WfwVbNoRCMEZIN4"/>
 </div>
 <span class="text-label-md font-label-md text-primary">Advanced Engineering Suite</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Senior web engineer writing clean code on multi-monitor setup.</p>
 </div>
 </div>
-<!-- Item 3 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI4ZI7KHp6fgysLSVNINueUdoZQ2uNsEUqd0uGCgGF9HGHXwSG2SJNbZFb1ByfHV9BgChCRDUkyGkZhw9LTf855KfzhjfOiEutK2EWrxd19NXyZMTEkQCbS_1hfVlAUj5XpPEa8iqzHQflE5b39QaElC1LwiUnZNtraize4f0EK2p19pWYSqPbdXwKLyZbNS5kchn4NYtYRFfYPHNF9Cl2ls3m_aogB-9dmkmO37I">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI4ZI7KHp6fgysLSVNINueUdoZQ2uNsEUqd0uGCgGF9HGHXwSG2SJNbZFb1ByfHV9BgChCRDUkyGkZhw9LTf855KfzhjfOiEutK2EWrxd19NXyZMTEkQCbS_1hfVlAUj5XpPEa8iqzHQflE5b39QaElC1LwiUnZNtraize4f0EK2p19pWYSqPbdXwKLyZbNS5kchn4NYtYRFfYPHNF9Cl2ls3m_aogB-9dmkmO37I"/>
 </div>
 <span class="text-label-md font-label-md text-primary">Cinematic Camera Setup</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Professional videographer capturing commercial footage with high precision gimbal.</p>
 </div>
 </div>
-<!-- Item 4 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBTtvvcFf5g0LAPnZ7x9QZbAcrglos5Krn3e4-e7o8LlZPmZXCIMdFwdMqKioTOvuUVoi1qjyq1E1S6HwrTu-oVTNAyxpPQQ64DTW4bzIYl95wImeMdpu8o1-kStIgThi-yVOifDKj28qcRwVc3MS5pR0onXSzUPw8OOprSyNnXJitjHZqHGvrreaAEW6PxlcjVFFNLgtbTtMZHyHiRgvdyNgsVuc9e5keqZaa8Is">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBTtvvcFf5g0LAPnZ7x9QZbAcrglos5Krn3e4-e7o8LlZPmZXCIMdFwdMqKioTOvuUVoi1qjyq1E1S6HwrTu-oVTNAyxpPQQ64DTW4bzIYl95wImeMdpu8o1-kStIgThi-yVOifDKj28qcRwVc3MS5pR0onXSzUPw8OOprSyNnXJitjHZqHGvrreaAEW6PxlcjVFFNLgtbTtMZHyHiRgvdyNgsVuc9e5keqZaa8Is"/>
 </div>
 <span class="text-label-md font-label-md text-primary">Brand Design Review</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Creative director evaluating modern UI typography on tablet screen.</p>
 </div>
 </div>
-<!-- Item 5 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADuZTordoPufWBqS-WD7u-ATVmwbIooFpyikuUwB9_jLlVMw0sE25EPlqmETDLOR-DOV_H88WbxBhDFKVjdl4uFPnZX0RgH2U6dEWlpevwd2lBA9eS5WHpNeocnIZo66xFaOVZULtboqB7KjRUjEqWvVmEJPGfppIK6dBDAyi2JKACvOQLVRKwIhxOefER9eErfsFNXcT_YdufchIvlPFgA-VR-3D8JOLfEg7GH2g">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADuZTordoPufWBqS-WD7u-ATVmwbIooFpyikuUwB9_jLlVMw0sE25EPlqmETDLOR-DOV_H88WbxBhDFKVjdl4uFPnZX0RgH2U6dEWlpevwd2lBA9eS5WHpNeocnIZo66xFaOVZULtboqB7KjRUjEqWvVmEJPGfppIK6dBDAyi2JKACvOQLVRKwIhxOefER9eErfsFNXcT_YdufchIvlPFgA-VR-3D8JOLfEg7GH2g"/>
 </div>
 <span class="text-label-md font-label-md text-primary">Analytics Growth Screen</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Digital marketer analyzing performance metrics on glowing dashboard displays.</p>
 </div>
 </div>
-<!-- Item 6 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYPMKUyGDtzCYzTvxEeFfm8FA-rmabo8FJq3LcPccYSL8YnSgsuRgqpjGOCeppUSzqFNce11Vj0kuX6fIkv-BlgbWU3Qh4_aJ-KvZ5mF2Wav6nw29CFuHL8K4TubfZ9cIsgah_D4ptl7aeZE-hBmS8XNcRf2HD_id5KhY-PBDKNKV-OiTPxeF3ejIj4SU0TQ-ybs1K5gsPynosehfhRrcF_k_1OScbou_cAoAVGpg">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYPMKUyGDtzCYzTvxEeFfm8FA-rmabo8FJq3LcPccYSL8YnSgsuRgqpjGOCeppUSzqFNce11Vj0kuX6fIkv-BlgbWU3Qh4_aJ-KvZ5mF2Wav6nw29CFuHL8K4TubfZ9cIsgah_D4ptl7aeZE-hBmS8XNcRf2HD_id5KhY-PBDKNKV-OiTPxeF3ejIj4SU0TQ-ybs1K5gsPynosehfhRrcF_k_1OScbou_cAoAVGpg"/>
 </div>
 <span class="text-label-md font-label-md text-primary">Audio Mixing Console</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Sound engineer adjusting acoustic sliders in professional recording studio.</p>
 </div>
 </div>
-<!-- Item 7 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk5Gaosx78-D6jMmPVwdNTmDJYpitfc5gNQoDKzfwp15jzf2VOJJU3QKGh3iZy_Q9arHwFtFQYILMkS_DdExIo4WEu2JzEGk5ZZyDyOy1YazlfaSroWwpRrd0_GIkVMibPbeSHobUsSW4d7aK4e1h--Bzj_umcKlXvhcKlX0wqOCqCDK2pSCUDSJ-YRqu0yPQmkUvXBS9-7x5wOrMgwOY72j285KKwQQW5hYX2PmU">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk5Gaosx78-D6jMmPVwdNTmDJYpitfc5gNQoDKzfwp15jzf2VOJJU3QKGh3iZy_Q9arHwFtFQYILMkS_DdExIo4WEu2JzEGk5ZZyDyOy1YazlfaSroWwpRrd0_GIkVMibPbeSHobUsSW4d7aK4e1h--Bzj_umcKlXvhcKlX0wqOCqCDK2pSCUDSJ-YRqu0yPQmkUvXBS9-7x5wOrMgwOY72j285KKwQQW5hYX2PmU"/>
 </div>
 <span class="text-label-md font-label-md text-primary">3D Motion Graphics</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Motion artist sculpting complex character rigs on powerful workstation.</p>
 </div>
 </div>
-<!-- Item 8 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1xx-RO3LkRs6fqQ6csXGvY48C_LYrfFZgEevwgcqvBjh5wA5GcdsuSGRbFQV56Kp1VUoOxchk4_pKu_JbdfVvMwHOlKNimQRoRl8Aj04ebyzy4vr89Uvka4XphCnWka9GFd8xQ_b5Es-c5PBMKqmCvl-xsnGtXy7zRXrb3XIs3qR2rJocc8Q_grDEkbRlfIdCdje1EjLgQSZiIx16Yq9Wdt8pxt2Ti6mZQLPKB98">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1xx-RO3LkRs6fqQ6csXGvY48C_LYrfFZgEevwgcqvBjh5wA5GcdsuSGRbFQV56Kp1VUoOxchk4_pKu_JbdfVvMwHOlKNimQRoRl8Aj04ebyzy4vr89Uvka4XphCnWka9GFd8xQ_b5Es-c5PBMKqmCvl-xsnGtXy7zRXrb3XIs3qR2rJocc8Q_grDEkbRlfIdCdje1EjLgQSZiIx16Yq9Wdt8pxt2Ti6mZQLPKB98"/>
 </div>
 <span class="text-label-md font-label-md text-primary">Commercial Photo Shoot</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Professional photographer capturing luxury products in daylight studio.</p>
 </div>
 </div>
-<!-- Item 9 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdNBYN6ZHFuUkoBzmM2bqca_07bYQK9rZR2Avgrqee0qQlOCTmECoTnhciuNLYsevngVXjrIgFt9u2wB25kudnM6C7SPmS6Vrt56HXnAkUde2bZqLc0HS7AAz4Y1J3z8d3fr-ms8mgyT7OVjIsWn8H7jVqLrcA0oX5Jn1JXssSt7asRJBRay2NYHPZYdaBf-PJXKqTsPyaehrUVNPFuqfuVhtppPFP2cBAGKQyRag">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdNBYN6ZHFuUkoBzmM2bqca_07bYQK9rZR2Avgrqee0qQlOCTmECoTnhciuNLYsevngVXjrIgFt9u2wB25kudnM6C7SPmS6Vrt56HXnAkUde2bZqLc0HS7AAz4Y1J3z8d3fr-ms8mgyT7OVjIsWn8H7jVqLrcA0oX5Jn1JXssSt7asRJBRay2NYHPZYdaBf-PJXKqTsPyaehrUVNPFuqfuVhtppPFP2cBAGKQyRag"/>
 </div>
 <span class="text-label-md font-label-md text-primary">Store Architecture Map</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">E-commerce strategist planning multi-vendor architecture on whiteboard.</p>
 </div>
 </div>
-<!-- Item 10 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH7pvYtR1F8Df9_JvsET4vxEBSNcbuSIslHaa6dzz2eA6sd3itlqzZAYN-42P-ihZymV3qY00fjY_unC6Z1XoWWTsydLAHyw-1awfFepVHMWwA5xilkgdL1-sP3Du0O8D9PLaw213OqA7UVcwliRLzlp--sfvpLrXTIG2ZE6W2anYQqJYdDq3NoWubUI66w1N8lMXolRHvE0uLwXra13iaTJBvX_2qpB1IEeu2an4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH7pvYtR1F8Df9_JvsET4vxEBSNcbuSIslHaa6dzz2eA6sd3itlqzZAYN-42P-ihZymV3qY00fjY_unC6Z1XoWWTsydLAHyw-1awfFepVHMWwA5xilkgdL1-sP3Du0O8D9PLaw213OqA7UVcwliRLzlp--sfvpLrXTIG2ZE6W2anYQqJYdDq3NoWubUI66w1N8lMXolRHvE0uLwXra13iaTJBvX_2qpB1IEeu2an4"/>
 </div>
 <span class="text-label-md font-label-md text-primary">Social Media Strategy</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Content strategist outlining editorial calendar metrics in vibrant lounge.</p>
 </div>
 </div>
-<!-- Item 11 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFc_XvXrCaEVamfz1kAkMb4B1iy36K6WjDlF_P3imI5E0LBc7VxO-4efkf0CAPFfn8Uemn-N3o29CuC43mM5iJ_ON7GwbXKnedMidJkqAekHv9IwtTB-vJg9FP_7XgV601NrQa_niV5AZvgsPf6URMAzfmxVy_vWxgjuKSWGG5oh8kZZXwm-IwAL6LZWMA-7vtt7pJu8mgsIyvjG6B0EwboZnELxBI-L_WCXVVHKU">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFc_XvXrCaEVamfz1kAkMb4B1iy36K6WjDlF_P3imI5E0LBc7VxO-4efkf0CAPFfn8Uemn-N3o29CuC43mM5iJ_ON7GwbXKnedMidJkqAekHv9IwtTB-vJg9FP_7XgV601NrQa_niV5AZvgsPf6URMAzfmxVy_vWxgjuKSWGG5oh8kZZXwm-IwAL6LZWMA-7vtt7pJu8mgsIyvjG6B0EwboZnELxBI-L_WCXVVHKU"/>
 </div>
 <span class="text-label-md font-label-md text-primary">SEO Authority Graphs</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Specialist analyzing keyword ranking surges and organic traffic data.</p>
 </div>
 </div>
-<!-- Item 12 -->
-<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-4 border border-outline-variant flex flex-col justify-between hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 group reveal-on-scroll">
 <div>
 <div class="h-48 rounded mb-3 overflow-hidden relative border border-outline-variant">
-<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC41KZLTTlCWFegcxoHNFoQ7H1BF3iZlqY9LAPibfVjRsW7HBbJz0krDnwpP-lDMVf1BvrRo561OPubqZiPaDs93oUrjDcW9-cx06_PXg1r02gU78ktXYY5gNE_saCxqMX33Um38ctmNX7hEfoLSoN8ZMyLc-r8-5RJ3tcvGWj5kz91d4XftndSHkNjAQIwceEL4VSOiqWPKDN2uPaxoiVWwEf4zUDHdTqptcin28M">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" draggable="false" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC41KZLTTlCWFegcxoHNFoQ7H1BF3iZlqY9LAPibfVjRsW7HBbJz0krDnwpP-lDMVf1BvrRo561OPubqZiPaDs93oUrjDcW9-cx06_PXg1r02gU78ktXYY5gNE_saCxqMX33Um38ctmNX7hEfoLSoN8ZMyLc-r8-5RJ3tcvGWj5kz91d4XftndSHkNjAQIwceEL4VSOiqWPKDN2uPaxoiVWwEf4zUDHdTqptcin28M"/>
 </div>
 <span class="text-label-md font-label-md text-primary">Copywriting Manifestos</span>
 <p class="text-body-sm font-body-sm text-on-surface-variant mt-2">Copywriter drafting persuasive brand narratives on mechanical keyboard.</p>
@@ -767,120 +813,109 @@
 </div>
 </div>
 </section>
-<!-- 8. TESTIMONIALS -->
 <section class="py-20 bg-background text-on-surface" id="testimonials">
 <div class="max-w-7xl mx-auto px-gutter">
-<div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll is-visible">
-<span class="text-label-md font-label-md text-secondary">Client Success Stories</span>
+<div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal-on-scroll">
+<span class="text-label-md font-label-md text-secondary select-none-decorative">Client Success Stories</span>
 <h2 class="text-headline-lg font-headline-lg">What Nagpur Business Leaders Say About Our Creative Productions</h2>
 <p class="text-body-md font-body-md text-on-surface-variant">Read authentic reviews from enterprises who partnered with Stylishtrends_Pboie to accelerate growth.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<!-- Testimonial 1 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
 <div class="space-y-3">
-<div class="flex text-primary"><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
+<div class="flex text-primary select-none-decorative"><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
 <p class="text-body-sm text-on-surface-variant">"Stylishtrends_Pboie completely transformed our online storefront. Their web development team delivered a lightning-fast platform that increased our conversion rate by 140% within just two months of launch."</p>
 </div>
 <div>
-<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Rajesh Sharma<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
+<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Rajesh Sharma<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
 <span class="text-label-md text-secondary">Civil Lines, Nagpur</span>
 </div>
 </div>
-<!-- Testimonial 2 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
 <div class="space-y-3">
-<div class="flex text-primary"><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
+<div class="flex text-primary select-none-decorative"><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
 <p class="text-body-sm text-on-surface-variant">"The cinematic brand film produced by Pooja and her Nagpur crew exceeded all our expectations. Our customer engagement surged by over 250% across Instagram and YouTube channels."</p>
 </div>
 <div>
-<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Priya Deshmukh<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
+<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Priya Deshmukh<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
 <span class="text-label-md text-secondary">Dharampeth, Nagpur</span>
 </div>
 </div>
-<!-- Testimonial 3 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
 <div class="space-y-3">
-<div class="flex text-primary"><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
+<div class="flex text-primary select-none-decorative"><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
 <p class="text-body-sm text-on-surface-variant">"Working with Nagpur's finest creative agency was an absolute breeze. Their performance marketing strategy generated a consistent 4.5x ROAS and scaled our monthly revenue significantly."</p>
 </div>
 <div>
-<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Amit Kulkarni<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
+<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Amit Kulkarni<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
 <span class="text-label-md text-secondary">Sadar, Nagpur</span>
 </div>
 </div>
-<!-- Testimonial 4 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
 <div class="space-y-3">
-<div class="flex text-primary"><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
+<div class="flex text-primary select-none-decorative"><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
 <p class="text-body-sm text-on-surface-variant">"Their UI/UX design overhaul gave our enterprise application a world-class look and feel. User retention improved by 85% and customer complaints dropped to near zero."</p>
 </div>
 <div>
-<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Sneha Joshi<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
+<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Sneha Joshi<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
 <span class="text-label-md text-secondary">Habeeb Nagar, Nagpur</span>
 </div>
 </div>
-<!-- Testimonial 5 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
 <div class="space-y-3">
-<div class="flex text-primary"><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
+<div class="flex text-primary select-none-decorative"><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
 <p class="text-body-sm text-on-surface-variant">"The commercial photography and e-commerce catalog assets delivered by Stylishtrends_Pboie drove a 3x increase in our online orders. Absolute professionals in every regard!"</p>
 </div>
 <div>
-<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Vikram Tiwari<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
+<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Vikram Tiwari<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
 <span class="text-label-md text-secondary">IT Park, Nagpur</span>
 </div>
 </div>
-<!-- Testimonial 6 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
 <div class="space-y-3">
-<div class="flex text-primary"><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
+<div class="flex text-primary select-none-decorative"><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
 <p class="text-body-sm text-on-surface-variant">"Their SEO expertise propelled our website to the #1 spot on Google for key regional search terms. Organic web traffic grew by over 300% within six months."</p>
 </div>
 <div>
-<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Ananya Verma<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
+<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Ananya Verma<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
 <span class="text-label-md text-secondary">Laxmi Nagar, Nagpur</span>
 </div>
 </div>
-<!-- Testimonial 7 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
 <div class="space-y-3">
-<div class="flex text-primary"><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
+<div class="flex text-primary select-none-decorative"><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
 <p class="text-body-sm text-on-surface-variant">"Unmatched quality and lightning-fast turnaround times. They successfully managed our social media ecosystem, adding over 50,000 loyal followers in record time."</p>
 </div>
 <div>
-<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Rohan Nandedkar<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
+<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Rohan Nandedkar<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
 <span class="text-label-md text-secondary">Pratap Nagar, Nagpur</span>
 </div>
 </div>
-<!-- Testimonial 8 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
 <div class="space-y-3">
-<div class="flex text-primary"><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
+<div class="flex text-primary select-none-decorative"><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
 <p class="text-body-sm text-on-surface-variant">"Their cloud hosting and DevOps configuration gave us 99.9% uptime with zero server lag during our mega festival sales event handling over 100,000 concurrent visitors."</p>
 </div>
 <div>
-<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Meera Shrivastava<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
+<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Meera Shrivastava<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
 <span class="text-label-md text-secondary">Bajaj Nagar, Nagpur</span>
 </div>
 </div>
-<!-- Testimonial 9 -->
-<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll is-visible">
+<div class="rounded-xl bg-surface-container p-6 border border-outline-variant flex flex-col justify-between space-y-4 hover:border-primary hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(255,215,0,0.12)] transition-all duration-300 reveal-on-scroll">
 <div class="space-y-3">
-<div class="flex text-primary"><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
+<div class="flex text-primary select-none-decorative"><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg><svg class="w-4 h-4 text-primary fill-current" viewbox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg></div>
 <p class="text-body-sm text-on-surface-variant">"Pooja Deshmukh and her Nagpur team deliver world-class creative standards with genuine local warmth. They are our go-to partners for all digital productions."</p>
 </div>
 <div>
-<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Karan Mehra<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
+<h4 class="text-headline-sm font-headline-sm font-bold text-on-surface">Karan Mehra<svg aria-hidden="true" class="inline-block w-4 h-4 ml-1.5 align-middle" fill="#ffd700" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.2 14.5l-4.2-4.2 1.4-1.4 2.8 2.8 6.2-6.2 1.4 1.4-7.6 7.6z"></path></svg></h4>
 <span class="text-label-md text-secondary">Ramdaspeth, Nagpur</span>
 </div>
 </div>
 </div>
 </div>
 </section>
-<!-- 9. QUOTE SECTION -->
 <section class="py-20 bg-surface-container-lowest text-on-surface border-y border-outline-variant">
-<div class="max-w-4xl mx-auto px-gutter text-center space-y-6 reveal-on-scroll is-visible">
+<div class="max-w-4xl mx-auto px-gutter text-center space-y-6 reveal-on-scroll">
 <span class="material-symbols-outlined text-5xl text-primary" data-icon="format_quote">format_quote</span>
 <blockquote class="text-headline-md font-headline-md text-on-surface italic leading-relaxed">
 "Design is not just what it looks like and feels like. Design is how it works, inspires, and drives lasting market transformation."
@@ -891,12 +926,11 @@
 </div>
 </div>
 </section>
-<!-- 10. FINAL INFO BLOCK -->
 <section class="py-20 bg-background text-on-surface">
-<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-12 reveal-on-scroll is-visible">
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-12 reveal-on-scroll">
 <div class="space-y-4">
 <div class="flex items-center gap-3">
-<div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary font-bold shadow-[0_0_15px_rgba(255,215,0,0.3)]">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary font-bold shadow-[0_0_15px_rgba(255,215,0,0.3)] select-none-decorative">
 <span class="material-symbols-outlined text-lg" data-icon="auto_awesome">auto_awesome</span>
 </div>
 <span class="text-headline-sm font-headline-sm font-bold text-on-surface"><h4 class="text-label-md font-label-md text-secondary uppercase" style="--tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; --tw-text-opacity: 1; color: rgb(212, 175, 55); user-select: text !important; outline: none !important; box-shadow: none !important;">quck summary</h4></span>
@@ -936,21 +970,19 @@
 </div>
 </div>
 </section>
-<!-- 11. FOOTER CTA -->
 <section class="py-20 bg-surface-container text-on-surface border-t border-outline-variant" id="cta">
-<div class="max-w-4xl mx-auto px-gutter text-center space-y-8 reveal-on-scroll is-visible">
+<div class="max-w-4xl mx-auto px-gutter text-center space-y-8 reveal-on-scroll">
 <h2 class="text-headline-lg font-headline-lg">Ready To Transform Your Brand With Cinematic Digital Excellence Today?</h2>
 <p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto">Connect directly with our Nagpur experts via WhatsApp or follow our creative journey across social media channels.</p>
 <div class="pt-4 flex flex-wrap justify-center gap-4 items-center">
 <a class="px-space-md py-4 rounded bg-[#25D366] text-white font-label-md font-bold hover:opacity-90 transition-all flex items-center gap-3 shadow-[0_0_20px_rgba(37,211,102,0.4)] animate-whatsapp-pulse" href="https://wa.me/9834941993?text=Hi,%20I%20saw%20your%20demo%20website%20and%20want%20to%20know%20more%20about%20your%20web%20development%20services." target="_blank">
-<span class="material-symbols-outlined text-xl" data-icon="chat" style="font-variation-settings: &quot;FILL&quot; 1;">chat</span>
+<span class="material-symbols-outlined text-xl" data-icon="chat" style='font-variation-settings: "FILL" 1;'>chat</span>
             Connect on WhatsApp
           </a>
 </div>
 <div class="pt-6 flex justify-center gap-4"><a aria-label="Instagram" class="px-4 py-2 rounded bg-[#E4405F]/20 border border-[#E4405F]/40 flex items-center gap-2 text-on-surface hover:bg-[#E4405F] hover:text-white transition-all shadow-[0_0_10px_rgba(228,64,95,0.2)]" href="https://www.instagram.com/stylishtrends_pboie/" target="_blank"><span class="material-symbols-outlined" data-icon="photo_camera">photo_camera</span><span class="text-label-md font-label-md">Instagram</span></a><a aria-label="YouTube" class="px-4 py-2 rounded bg-[#FF0000]/20 border border-[#FF0000]/40 flex items-center gap-2 text-on-surface hover:bg-[#FF0000] hover:text-white transition-all shadow-[0_0_10px_rgba(255,0,0,0.2)]" href="https://www.youtube.com/@Stylishtrends_Pboie_Pro" target="_blank"><span class="material-symbols-outlined" data-icon="smart_display">smart_display</span><span class="text-label-md font-label-md">YouTube</span></a><a aria-label="Threads" class="px-4 py-2 rounded bg-surface border border-outline-variant flex items-center gap-2 text-on-surface hover:bg-surface-bright hover:text-primary transition-all shadow-[0_0_10px_rgba(255,215,0,0.1)]" href="https://www.threads.com/@stylishtrends_pboie?hl=en" target="_blank"><span class="material-symbols-outlined" data-icon="alternate_email">alternate_email</span><span class="text-label-md font-label-md">Threads</span></a></div>
 </div>
 </section>
-<!-- 12. DISCLAIMER -->
 <footer class="bg-surface-container-lowest py-12 border-t border-outline-variant">
 <div class="max-w-7xl mx-auto px-gutter text-center space-y-4">
 <p class="text-body-sm font-body-sm text-on-surface-variant">© 2024 Stylishtrends_Pboie Nagpur. All rights reserved. Demo website for educational purposes.</p>
@@ -961,22 +993,107 @@
     const revealElements = document.querySelectorAll(".reveal-on-scroll");
     if (!("IntersectionObserver" in window)) {
       revealElements.forEach((el) => el.classList.add("is-visible"));
-      return;
+    } else {
+      const observer = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
+      );
+      revealElements.forEach((el) => observer.observe(el));
     }
-    const observer = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            obs.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
-    );
-    revealElements.forEach((el) => observer.observe(el));
+
+    const menuBtn = document.getElementById("mobile-menu-btn");
+    const menuIcon = document.getElementById("mobile-menu-icon");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const header = document.getElementById("site-header");
+    let isMenuOpen = false;
+
+    const openMenu = () => {
+      if (!mobileMenu || !menuBtn) return;
+      isMenuOpen = true;
+      mobileMenu.style.display = "block";
+      mobileMenu.style.visibility = "visible";
+      requestAnimationFrame(() => {
+        mobileMenu.style.opacity = "1";
+        mobileMenu.style.transform = "translateY(0)";
+      });
+      menuBtn.setAttribute("aria-expanded", "true");
+      if (menuIcon) menuIcon.textContent = "close";
+    };
+
+    const closeMenu = () => {
+      if (!mobileMenu || !menuBtn) return;
+      isMenuOpen = false;
+      mobileMenu.style.opacity = "0";
+      mobileMenu.style.transform = "translateY(-8px)";
+      mobileMenu.style.visibility = "hidden";
+      mobileMenu.style.display = "none";
+      menuBtn.setAttribute("aria-expanded", "false");
+      if (menuIcon) menuIcon.textContent = "menu";
+    };
+
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (isMenuOpen) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!isMenuOpen) return;
+        const target = e.target;
+        if (
+          target instanceof Node &&
+          !mobileMenu.contains(target) &&
+          (!header || !header.contains(target))
+        ) {
+          closeMenu();
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && isMenuOpen) {
+          closeMenu();
+        }
+      });
+
+      window.addEventListener("resize", () => {
+        if (window.innerWidth >= 768 && isMenuOpen) {
+          closeMenu();
+        }
+      });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      anchor.addEventListener("click", (e) => {
+        const href = anchor.getAttribute("href");
+        if (!href || href === "#") return;
+        const targetEl = document.querySelector(href);
+        if (targetEl) {
+          e.preventDefault();
+          const topPos = targetEl.getBoundingClientRect().top + window.scrollY - 80;
+          window.scrollTo({ top: Math.max(0, topPos), behavior: "smooth" });
+        }
+        if (isMenuOpen) {
+          closeMenu();
+        }
+      });
+    });
+
+    document.addEventListener("contextmenu", (e) => {
+      if (e.target && e.target.tagName === "IMG") {
+        e.preventDefault();
+      }
+    });
   });
 </script>
-
-
 </body></html>
