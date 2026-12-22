@@ -107,75 +107,6 @@
     scroll-behavior: smooth;
   }
 
-  /* Complete Client-Side Content Protection (CSS) */
-  body,
-  body * {
-    user-select: none !important;
-    -webkit-user-select: none !important;
-    -moz-user-select: none !important;
-    -ms-user-select: none !important;
-    -webkit-touch-callout: none !important;
-  }
-
-  img {
-    pointer-events: none !important;
-    user-drag: none !important;
-    -webkit-user-drag: none !important;
-    -webkit-touch-callout: none !important;
-  }
-
-  /* Solid Non-Transparent Navigation Bar & Responsive Locks */
-  #site-header {
-    background-color: #fff9ec !important;
-    background-image: none !important;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-    height: 80px !important;
-  }
-
-  #mobile-menu {
-    background-color: #fff9ec !important;
-    background-image: none !important;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-    top: 80px !important;
-    left: 0 !important;
-    right: 0 !important;
-    width: 100% !important;
-  }
-
-  #desktop-nav a {
-    white-space: nowrap !important;
-  }
-
-  @media (min-width: 768px) {
-    #desktop-nav {
-      display: flex !important;
-      flex-wrap: nowrap !important;
-      align-items: center !important;
-      overflow-x: visible !important;
-    }
-    #desktop-cta {
-      display: block !important;
-    }
-    #mobile-menu-toggle-wrap,
-    #mobile-menu-toggle,
-    #mobile-menu {
-      display: none !important;
-    }
-  }
-
-  @media (max-width: 767.98px) {
-    #desktop-nav,
-    #desktop-cta {
-      display: none !important;
-    }
-    #mobile-menu-toggle-wrap {
-      display: flex !important;
-      align-items: center !important;
-    }
-  }
-
   @keyframes fadeInUp {
     from {
       opacity: 0;
@@ -274,53 +205,36 @@
 <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/aida-public/AB6AXuAZOaAxItAtD_yxqVbwbl3K13qmCM0ItQsQO4qPvNBbc0CK_YrLtIoW3WGhj6TdLPH_amrfh6sBfWQzzlJ1UnJNrkBjn45lE7ONHkX0wzEpEvNnIVKnYHyjsTv7k5LUe8MPLe51YHGb5-0VEHaRwCXJWYf38mI_jG0xmJ207h6BZ1rV4GPp-jbIFsqeVs3aL4YYVH8iKQtqNOLuwIK0Cud5W8BLrs0hMWOcuz2aND4CaqxiyTmhTTi6"></head>
 <body class="bg-background text-on-background font-body-md antialiased selection:bg-primary selection:text-on-primary">
 <!-- Top Navigation Bar -->
-<header id="site-header" class="fixed top-0 left-0 right-0 z-50 h-20 border-b border-outline-variant" style="background-color: #fff9ec;">
-<div class="flex justify-between items-center w-full h-full px-4 md:px-gutter max-w-7xl mx-auto">
-<div class="flex items-center gap-3 shrink-0">
-<div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary font-bold shadow-[0_0_15px_rgba(255,215,0,0.3)] shrink-0">
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-gutter py-space-sm max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary font-bold shadow-[0_0_15px_rgba(255,215,0,0.3)]">
 <img alt="Logo" class="w-full h-full object-cover rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLJQav8ywa6KhEr5vFqxnl5hFQLgyC2uI67iOhWR22_Fnok3Q-wdld8xA5ijjKqWVB6LG8d7u9HJZ9ULqXg9Di7a1RfcV5_ye1XLmsaxBpgnX8Vdk3UG2J5K-SHQV052Io_eWtsHRFaszFz6c-wkkiiOaLU1YAT5Pvd2evD-Ia8V_H9JbkCaXGrH8PPxQkwcRLwqmoQroanYLNAJjq8b4xAt0fQxaBb1Ej_xBjTLFZiPAn77GwD0xo">
 </div>
-<a class="text-headline-sm font-headline-sm font-bold text-on-surface dark:text-on-surface italic text-primary whitespace-nowrap" href="#home">Stylishtrends_Pboie</a>
+<a class="text-headline-sm font-headline-sm font-bold text-on-surface dark:text-on-surface italic text-primary" href="#home">Stylishtrends_Pboie</a>
 </div>
-<nav id="desktop-nav" class="hidden md:flex items-center gap-4 lg:gap-space-md whitespace-nowrap">
-<a class="text-label-md font-label-md font-bold transition-all duration-200 text-on-surface-variant whitespace-nowrap" href="#home">Home</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200 whitespace-nowrap" href="#services">Services</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200 whitespace-nowrap" href="#whyus">Why Us</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200 whitespace-nowrap" href="#about">About</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200 whitespace-nowrap" href="#founder">Founder</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200 whitespace-nowrap" href="#gallery">Gallery</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200 whitespace-nowrap" href="#testimonials">Testimonials</a>
-<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200 whitespace-nowrap" href="#contact">Contact</a>
+<nav class="hidden md:flex items-center gap-space-md">
+<a class="text-label-md font-label-md font-bold transition-all duration-200 text-on-surface-variant" href="#home">Home</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#services">Services</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#whyus">Why Us</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#about">About</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#founder">Founder</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#gallery">Gallery</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#testimonials">Testimonials</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors transition-all duration-200" href="#contact">Contact</a>
 </nav>
-<div id="desktop-cta" class="hidden md:block shrink-0">
-<a class="px-space-sm py-2 rounded bg-primary text-on-primary font-label-md hover:opacity-90 transition-all duration-200 flex items-center gap-2 shadow-[0_0_15px_rgba(255,215,0,0.2)] animate-gold-shimmer whitespace-nowrap" href="https://wa.me/9834941993?text=Hi,%20I%20saw%20your%20demo%20website%20and%20want%20to%20know%20more%20about%20your%20web%20development%20services." target="_blank">
+<div class="hidden md:block">
+<a class="px-space-sm py-2 rounded bg-primary text-on-primary font-label-md hover:opacity-90 transition-all duration-200 flex items-center gap-2 shadow-[0_0_15px_rgba(255,215,0,0.2)] animate-gold-shimmer" href="https://wa.me/9834941993?text=Hi,%20I%20saw%20your%20demo%20website%20and%20want%20to%20know%20more%20about%20your%20web%20development%20services." target="_blank">
 <span class="material-symbols-outlined text-sm" data-icon="chat">chat</span>
           Get in Touch
         </a>
 </div>
-<div id="mobile-menu-toggle-wrap" class="md:hidden shrink-0">
-<button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="text-on-surface p-2 min-h-[48px] min-w-[48px] flex items-center justify-center">
-<span id="mobile-menu-icon" class="material-symbols-outlined" data-icon="menu">menu</span>
+<div class="md:hidden">
+<button class="text-on-surface p-2">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
 </button>
 </div>
 </div>
-<!-- Mobile Dropdown Menu -->
-<nav id="mobile-menu" aria-label="Mobile navigation" class="fixed top-20 left-0 right-0 w-full z-40 border-b border-outline-variant shadow-xl divide-y divide-outline-variant/40" style="display: none; opacity: 0; transform: translateY(-8px); background-color: #fff9ec; transition: opacity 0.2s ease, transform 0.2s ease;">
-<a class="mobile-nav-link flex items-center w-full min-h-[48px] px-6 py-3 text-label-md font-label-md font-bold text-on-surface-variant hover:text-primary" href="#home">Home</a>
-<a class="mobile-nav-link flex items-center w-full min-h-[48px] px-6 py-3 text-label-md font-label-md text-on-surface-variant hover:text-primary" href="#services">Services</a>
-<a class="mobile-nav-link flex items-center w-full min-h-[48px] px-6 py-3 text-label-md font-label-md text-on-surface-variant hover:text-primary" href="#whyus">Why Us</a>
-<a class="mobile-nav-link flex items-center w-full min-h-[48px] px-6 py-3 text-label-md font-label-md text-on-surface-variant hover:text-primary" href="#about">About</a>
-<a class="mobile-nav-link flex items-center w-full min-h-[48px] px-6 py-3 text-label-md font-label-md text-on-surface-variant hover:text-primary" href="#founder">Founder</a>
-<a class="mobile-nav-link flex items-center w-full min-h-[48px] px-6 py-3 text-label-md font-label-md text-on-surface-variant hover:text-primary" href="#gallery">Gallery</a>
-<a class="mobile-nav-link flex items-center w-full min-h-[48px] px-6 py-3 text-label-md font-label-md text-on-surface-variant hover:text-primary" href="#testimonials">Testimonials</a>
-<a class="mobile-nav-link flex items-center w-full min-h-[48px] px-6 py-3 text-label-md font-label-md text-on-surface-variant hover:text-primary" href="#contact">Contact</a>
-<div class="px-6 py-3">
-<a class="w-full min-h-[48px] px-space-sm py-3 rounded bg-primary text-on-primary font-label-md font-bold hover:opacity-90 transition-all duration-200 flex items-center justify-center gap-2 shadow-[0_0_15px_rgba(255,215,0,0.2)]" href="https://wa.me/9834941993?text=Hi,%20I%20saw%20your%20demo%20website%20and%20want%20to%20know%20more%20about%20your%20web%20development%20services." target="_blank">
-<span class="material-symbols-outlined text-sm" data-icon="chat">chat</span>
-          Get in Touch
-        </a>
-</div>
-</nav>
 </header>
 <!-- Sticky WhatsApp Button -->
 <div class="fixed bottom-6 right-6 z-50">
@@ -1044,154 +958,23 @@
 </footer>
 <script>
   document.addEventListener("DOMContentLoaded", () => {
-    // 1. Reveal on scroll animations
     const revealElements = document.querySelectorAll(".reveal-on-scroll");
     if (!("IntersectionObserver" in window)) {
       revealElements.forEach((el) => el.classList.add("is-visible"));
-    } else {
-      const observer = new IntersectionObserver(
-        (entries, obs) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("is-visible");
-              obs.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
-      );
-      revealElements.forEach((el) => observer.observe(el));
+      return;
     }
-
-    // 2. Responsive Navigation Bar Controls (Direct Inline Styles)
-    const header = document.getElementById("site-header");
-    const menuToggle = document.getElementById("mobile-menu-toggle");
-    const menuIcon = document.getElementById("mobile-menu-icon");
-    const mobileMenu = document.getElementById("mobile-menu");
-    const HEADER_OFFSET = 80;
-    let isMenuOpen = false;
-
-    function openMenu() {
-      if (!mobileMenu || !menuIcon || !menuToggle) return;
-      isMenuOpen = true;
-      mobileMenu.style.display = "block";
-      mobileMenu.style.opacity = "0";
-      mobileMenu.style.transform = "translateY(-8px)";
-      requestAnimationFrame(() => {
-        mobileMenu.style.opacity = "1";
-        mobileMenu.style.transform = "translateY(0)";
-      });
-      menuIcon.textContent = "close";
-      menuIcon.setAttribute("data-icon", "close");
-      menuToggle.setAttribute("aria-expanded", "true");
-    }
-
-    function closeMenu() {
-      if (!mobileMenu || !menuIcon || !menuToggle) return;
-      isMenuOpen = false;
-      mobileMenu.style.opacity = "0";
-      mobileMenu.style.transform = "translateY(-8px)";
-      menuIcon.textContent = "menu";
-      menuIcon.setAttribute("data-icon", "menu");
-      menuToggle.setAttribute("aria-expanded", "false");
-      window.setTimeout(() => {
-        if (!isMenuOpen) {
-          mobileMenu.style.display = "none";
-        }
-      }, 200);
-    }
-
-    if (menuToggle) {
-      menuToggle.addEventListener("click", (e) => {
-        e.stopPropagation();
-        if (window.innerWidth >= 768) return;
-        if (isMenuOpen) {
-          closeMenu();
-        } else {
-          openMenu();
-        }
-      });
-    }
-
-    // Smooth scroll with 80px fixed-header offset
-    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-      anchor.addEventListener("click", (e) => {
-        const targetId = anchor.getAttribute("href");
-        if (!targetId || targetId === "#") return;
-        const targetEl = document.querySelector(targetId);
-        if (targetEl) {
-          e.preventDefault();
-          const topPosition = targetEl.getBoundingClientRect().top + window.pageYOffset - HEADER_OFFSET;
-          window.scrollTo({
-            top: Math.max(0, topPosition),
-            behavior: "smooth"
-          });
-          if (isMenuOpen) closeMenu();
-        }
-      });
-    });
-
-    // Close menu when clicking outside
-    document.addEventListener("click", (e) => {
-      if (isMenuOpen && header && !header.contains(e.target)) {
-        closeMenu();
-      }
-    });
-
-    // Close menu on Escape key
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && isMenuOpen) {
-        closeMenu();
-      }
-    });
-
-    // Close menu when resizing to desktop (>= 768px)
-    window.addEventListener("resize", () => {
-      if (window.innerWidth >= 768 && isMenuOpen) {
-        closeMenu();
-      }
-    });
-
-    // 3. Client-Side Content Protection (Code & Media Lock)
-    const blockEvent = (e) => {
-      e.preventDefault();
-      return false;
-    };
-
-    document.addEventListener("contextmenu", blockEvent);
-    document.addEventListener("selectstart", blockEvent);
-    document.addEventListener("dragstart", blockEvent);
-    document.addEventListener("copy", blockEvent);
-    document.addEventListener("cut", blockEvent);
-
-    document.addEventListener("keydown", (e) => {
-      const key = e.key ? e.key.toLowerCase() : "";
-      const isCtrlOrCmd = e.ctrlKey || e.metaKey;
-
-      // F12
-      if (e.key === "F12" || e.keyCode === 123) {
-        e.preventDefault();
-        return false;
-      }
-
-      // Ctrl/Cmd + U, S, C, X, A
-      if (isCtrlOrCmd && ["u", "s", "c", "x", "a"].includes(key)) {
-        e.preventDefault();
-        return false;
-      }
-
-      // Ctrl+Shift+I / J / C
-      if (e.ctrlKey && e.shiftKey && ["i", "j", "c"].includes(key)) {
-        e.preventDefault();
-        return false;
-      }
-
-      // Cmd+Option+I / J / C
-      if (e.metaKey && e.altKey && ["i", "j", "c"].includes(key)) {
-        e.preventDefault();
-        return false;
-      }
-    });
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
+    );
+    revealElements.forEach((el) => observer.observe(el));
   });
 </script>
 
